@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 15th Birthday ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(-45deg,#ffd6e8,#f7d6ff,#dbe8ff,#fff4d6);
+background-size:400% 400%;
+animation:bgMove 12s ease infinite;
+overflow-x:hidden;
+color:#444;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:60px 20px;
+text-align:center;
+}
+
+.loading{
+position:fixed;
+inset:0;
+background:#ffe9f5;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:999;
+transition:1s;
+}
+
+.heart{
+font-size:70px;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+50%{transform:scale(1.2);}
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.typing{
+border-right:3px solid hotpink;
+white-space:nowrap;
+overflow:hidden;
+width:0;
+animation:type 4s steps(35,end) forwards;
+}
+
+@keyframes type{
+to{width:100%;}
+}
+
+.btn{
+margin-top:35px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+background:white;
+color:#ff3d8b;
+box-shadow:0 0 25px pink;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.card{
+max-width:800px;
+padding:40px;
+border-radius:25px;
+background:rgba(255,255,255,.35);
+backdrop-filter:blur(15px);
+box-shadow:0 10px 35px rgba(0,0,0,.15);
+margin:20px;
+}
+
+.title{
+font-family:"Dancing Script";
+font-size:55px;
+margin-bottom:20px;
+color:#ff4b91;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+width:100%;
+max-width:1100px;
+margin-top:40px;
+}
+
+.photo{
+height:250px;
+border-radius:20px;
+background:rgba(255,255,255,.4);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:18px;
+transition:.4s;
+cursor:pointer;
+}
+
+.photo:hover{
+transform:translateY(-10px) scale(1.03);
+}
+
+.timeline{
+max-width:800px;
+width:100%;
+}
+
+.item{
+padding:20px;
+margin:20px;
+background:rgba(255,255,255,.4);
+border-radius:18px;
+}
+
+.wishes{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:20px;
+max-width:1100px;
+width:100%;
+}
+
+.wish{
+padding:25px;
+background:rgba(255,255,255,.35);
+border-radius:20px;
+transition:.4s;
+}
+
+.wish:hover{
+transform:translateY(-8px);
+}
+
+.celebrate h1{
+font-size:4rem;
+color:white;
+text-shadow:0 0 20px hotpink;
+}
+
+footer{
+padding:30px;
+text-align:center;
+font-size:18px;
+}
+
+.floating{
+position:fixed;
+top:-10%;
+font-size:22px;
+animation:fall linear infinite;
+opacity:.8;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(120vh) rotate(360deg);
+}
+}
+
+</style>
+</head>
+<body>
+
+<div class="loading">
+<div class="heart">❤️</div>
+<h2>Preparing something special... 💖</h2>
+</div>
+
+<section class="hero">
+
+<h1 class="typing">
+Heyyy Babeee 💖 It's your day today!! ✨🎉
+</h1>
+
+<button class="btn" onclick="document.getElementById('gallery').scrollIntoView()">
+💌 Open Your Surprise
+</button>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="title">Our Memories 📸</h2>
+
+<p>Replace these boxes with your own photos later.</p>
+
+<div class="gallery">
+
+<div class="photo">Photo 1</div>
+<div class="photo">Photo 2</div>
+<div class="photo">Photo 3</div>
+<div class="photo">Photo 4</div>
+<div class="photo">Photo 5</div>
+<div class="photo">Photo 6</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2 class="title">
+A Little Message For You ❤️
+</h2>
+
+<p>
+
+✨ Paste your love letter here...
+
+Lorem ipsum dolor sit amet...
+
+Replace this text with your own heartfelt message.
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Our Journey ❤️</h2>
+
+<div class="timeline">
+
+<div class="item">❤️ The day we met</div>
+
+<div class="item">🌸 Our favourite memory</div>
+
+<div class="item">✨ Our funniest moment</div>
+
+<div class="item">🌙 Our first photo</div>
+
+<div class="item">💖 Today</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">
+Birthday Wishes 🌸
+</h2>
+
+<div class="wishes">
+
+<div class="wish">💗 You deserve all the happiness.</div>
+
+<div class="wish">🌸 Keep smiling forever.</div>
+
+<div class="wish">🦋 Stay the amazing girl you are.</div>
+
+<div class="wish">✨ I'll always cheer for you.</div>
+
+</div>
+
+</section>
+
+<section class="celebrate">
+
+<h1>
+🎉 HAPPY 15TH BIRTHDAY MY LOVE 💖
+</h1>
+
+<br>
+
+<p style="max-width:700px;font-size:22px;">
+
+May your smile never fade,
+may all your dreams come true,
+and may this year be your happiest yet.
+
+❤️
+
+</p>
+
+<br>
+
+<button class="btn" onclick="surprise()">
+💝 One Last Surprise
+</button>
+
+</section>
+
+<footer>
+
+Made with ❤️ just for you.
+
+</footer>
+
+<script>
+
+setTimeout(()=>{
+document.querySelector(".loading").style.opacity="0";
+setTimeout(()=>{
+document.querySelector(".loading").style.display="none";
+},1000);
+},2500);
+
+function createHeart(){
+
+const h=document.createElement("div");
+
+h.className="floating";
+
+h.innerHTML=["💖","✨","🦋","🌸","⭐"][Math.floor(Math.random()*5)];
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=4+Math.random()*6+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},10000);
+
+}
+
+setInterval(createHeart,300);
+
+function surprise(){
+
+for(let i=0;i<120;i++){
+
+setTimeout(createHeart,i*25);
+
+}
+
+alert("💖 Happy Birthday Babee ❤️\n\nForever us ♾️");
+
+}
+
+</script>
+
+</body>
+</html>
